@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX 設計師個人介紹 | Personal Portfolio</title>
+    <meta name="description" content="UI/UX 設計師個人介紹網頁，展示專長、設計理念與精選作品。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 螢光背景與動態氣泡 -->
+    <div class="background-decor">
+        <div class="glow-sphere sphere-1"></div>
+        <div class="glow-sphere sphere-2"></div>
+        <div class="glow-sphere sphere-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- 導覽列 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <span class="logo-text">DESIGN<span class="highlight">LAB</span></span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link active">關於我</a>
+                <a href="#skills" class="nav-link">設計專長</a>
+                <a href="#portfolio" class="nav-link">精選作品</a>
+                <a href="#contact" class="nav-link btn-nav">聯絡我</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要內容區 -->
+    <main class="main-content">
+        <!-- Hero 個人介紹大卡片 -->
+        <section id="about" class="hero-section">
+            <div class="hero-container">
+                <!-- 大頭照與動態外框 -->
+                <div class="avatar-wrapper">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-box">
+                        <img src="avatar.jpg" alt="UI/UX 設計師大頭照" class="avatar-img" id="user-avatar">
+                        <div class="status-badge" id="status-badge">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Open for Projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 文字介紹 -->
+                <div class="hero-details">
+                    <div class="tag-pill">
+                        <i class="fa-solid fa-sparkles"></i> UI/UX Designer & Product Thinker
+                    </div>
+                    <h1 class="hero-name" id="hero-name">Alex Chen</h1>
+                    <h2 class="hero-title" id="hero-title">資深 UI/UX 設計師</h2>
+                    <p class="hero-intro" id="hero-intro">
+                        「專注於打造兼具直覺視覺美感與流暢使用者體驗的數位產品，致力於將複雜商業需求轉化為極致簡潔優雅的介面設計。」
+                    </p>
+
+                    <!-- 統計數據 / 亮點 -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">年設計經驗</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">40+</span>
+                            <span class="stat-label">完成專案</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">客戶滿意度</span>
+                        </div>
+                    </div>
+
+                    <!-- 按鈕行動組 -->
+                    <div class="hero-actions">
+                        <button class="btn btn-primary" id="btn-contact">
+                            <i class="fa-solid fa-paper-plane"></i> 立即聯繫
+                        </button>
+                        <button class="btn btn-secondary" id="btn-portfolio">
+                            <i class="fa-solid fa-layer-group"></i> 查看作品集
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 專長與技能 Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <span class="section-subtitle">MY EXPERTISE</span>
+                <h2 class="section-title">設計專長與核心技能</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <h3>UI 視覺介面設計</h3>
+                    <p>定義品牌視覺語言，創建高品質且具連貫性的 Design System 與動態元件。</p>
+                    <div class="tags">
+                        <span class="tag">Figma</span>
+                        <span class="tag">Design System</span>
+                        <span class="tag">UI Kits</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>UX 研究與原型</h3>
+                    <p>深入訪談使用者，建立 Persona 與 User Journey Map，並驗證互動邏輯。</p>
+                    <div class="tags">
+                        <span class="tag">User Research</span>
+                        <span class="tag">Wireframing</span>
+                        <span class="tag">Prototyping</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="card-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>跨平台響應式設計</h3>
+                    <p>兼顧 iOS, Android 與 Web 跨平臺無縫體驗，打造最適切流暢的介面佈局。</p>
+                    <div class="tags">
+                        <span class="tag">Responsive Web</span>
+                        <span class="tag">Mobile Apps</span>
+                        <span class="tag">Micro-interaction</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 作品預覽展示 Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="section-header">
+                <span class="section-subtitle">FEATURED WORKS</span>
+                <h2 class="section-title">精選設計案例展示</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-preview bg-preview-1">
+                        <span class="card-category">Mobile App</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>FinTech 智慧理財 App</h3>
+                        <p>重構資產管理介面與視覺圖表，提升用戶每日活躍度與留存率。</p>
+                        <a href="javascript:void(0)" class="card-link btn-view-project">探索案例 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-preview bg-preview-2">
+                        <span class="card-category">SaaS Dashboard</span>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>AI 數據分析儀表板</h3>
+                        <p>簡化複雜大數據呈現，打造直覺高效的企業級決策介面。</p>
+                        <a href="javascript:void(0)" class="card-link btn-view-project">探索案例 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 頁尾區塊 -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <h2>準備好開始合作了嗎？</h2>
+                <p>無論是有新專案需求、設計顧問諮詢，或單純想聊聊設計，都歡迎與我聯繫！</p>
+                <div class="social-links">
+                    <a href="javascript:void(0)" class="social-btn" title="Dribbble" id="social-dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                    <a href="javascript:void(0)" class="social-btn" title="Behance" id="social-behance"><i class="fa-brands fa-behance"></i></a>
+                    <a href="javascript:void(0)" class="social-btn" title="LinkedIn" id="social-linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="javascript:void(0)" class="social-btn" title="GitHub" id="social-github"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UI/UX Designer Portfolio. Crafted with Passion.</p>
+                <button class="scroll-top-btn" id="btn-scroll-top" title="回到頂部">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 互動 Contact Modal 彈窗 -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="modal-title">與我聯繫</h3>
+            <p class="modal-desc">留下您的訊息，我會在 24 小時內儘快回覆您！</p>
+            <form id="contact-form" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="input-name">您的姓名</label>
+                    <input type="text" id="input-name" placeholder="例如：王小明" required>
+                </div>
+                <div class="form-group">
+                    <label for="input-email">您的 Email</label>
+                    <input type="email" id="input-email" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="input-message">訊息內容</label>
+                    <textarea id="input-message" rows="4" placeholder="請描述您的合作需求..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="btn-submit-form">
+                    <i class="fa-solid fa-paper-plane"></i> 發送訊息
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 成功 Notification Toast -->
+    <div class="toast" id="toast">
+        <i class="fa-solid fa-circle-check"></i> 訊息已成功送出！謝謝您的聯繫。
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
